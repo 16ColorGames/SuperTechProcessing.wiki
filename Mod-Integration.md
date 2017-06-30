@@ -10,7 +10,7 @@ This will add a recipe that turns a piece of iron foil into a stick, which will 
 ## mods.supertech.processing.addExtrusion(ItemStack, IIngredient, int);
 This script is used to add a new recipe to the extruder. This functions identically to the addRoller method, but adds to the extruder instead.
 
-##mods.supertech.processing.addAssembly(ItemStack, IIngredient, IIngredient, IIngredient, IIngredient[])
+## mods.supertech.processing.addAssembly(ItemStack, IIngredient, IIngredient, IIngredient, IIngredient[])
 This script adds a new recipe to the Mechanical Assembler. This is the most complicated method currently added by the SuperTech Suite of mods. The first variable is the output, followed by the wiring, circuit, base block, and finally any extra materials required.
 An example is as follows:
 `mods.supertech.processing.addAssembly(<mekanism:EnergyCube>.withTag({tier: 0}), <ore:wireCopper> * 5, <ore:circuitBasic>, <mekanism:BasicBlock:8>, [<ore:battery> * 2, <ore:ingotIron>*4]);`
